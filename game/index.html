@@ -2,8 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Neon Apex Circuit</title>
-<style>html,body{margin:0;height:100%;overflow:hidden;background:#070b18}#game{display:block;width:100%;height:100%;touch-action:none}#status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-</style></head>
-<body><canvas id="game" aria-label="Neon Apex Circuit top-down racing game"></canvas><p id="status" role="status" aria-live="polite"></p>
-<script type="module" src="./src/main.js"></script></body></html>
+<meta name="theme-color" content="#07111e"><title>NEON APEX: NIGHT CIRCUIT</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="race" aria-label="Neon Apex coastal racing circuit"></canvas>
+<section id="menu" aria-label="Race setup">
+<div class="eyebrow">PORT AZURE · UNDERGROUND RACING SERIES</div>
+<h1>OWN THE<br><span>NIGHT.</span></h1>
+<p class="intro">Six drivers. Three laps. One street crown.<br>Brake into the harbor bends. Boost past the skyline.</p>
+<div class="choice-label">01 / CHOOSE YOUR MACHINE</div>
+<div class="choices" id="cars"><button class="selected" data-car="phantom"><b>PHANTOM GT</b><span>TOP SPEED ●●●●● · GRIP ●●●○○</span></button><button data-car="wraith"><b>WRAITH RS</b><span>TOP SPEED ●●●○○ · GRIP ●●●●●</span></button></div>
+<div class="choice-label">02 / CHOOSE YOUR RUN</div>
+<div class="choices" id="modes"><button class="selected" data-mode="championship"><b>STREET CROWN</b><span>3 LAPS · 5 RIVALS</span></button><button data-mode="timeattack"><b>AFTER HOURS</b><span>2 LAPS · 100 SECOND CHALLENGE</span></button></div>
+<button id="start">ENTER THE GRID <span>↗</span></button>
+<div class="hint">WASD / ARROWS TO DRIVE · SHIFT TO DRIFT · SPACE TO BOOST</div>
+</section>
+<div id="toolbar"><button id="camera" title="Switch camera (C)">CAMERA / CIRCUIT</button><button id="sound" title="Toggle sound (M)">SOUND OFF</button><button id="pause" title="Pause (P)">PAUSE</button><button id="restart" title="Restart (R)">RESTART ↻</button></div>
+<script type="module" src="app.js"></script>
+</body></html>
