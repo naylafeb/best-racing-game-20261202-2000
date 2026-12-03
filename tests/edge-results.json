@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "errors": [],
+  "timeout": {
+    "won": false,
+    "reason": "TIME EXPIRED",
+    "rank": 1,
+    "time": 100.00000000002565,
+    "bestLap": null,
+    "drift": 0
+  },
+  "checks": [
+    "Wraith selection",
+    "time attack 2 laps",
+    "timeout defeat",
+    "stationary no lap",
+    "zero creep",
+    "defeat restart",
+    "S brake",
+    "camera toggle",
+    "resize 1024x768"
+  ]
+}
